@@ -1,0 +1,17 @@
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\bin\Debug\net10.0-windows\Formative_SecBQuestion2.exe
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\bin\Debug\net10.0-windows\Formative_SecBQuestion2.deps.json
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\bin\Debug\net10.0-windows\Formative_SecBQuestion2.runtimeconfig.json
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\bin\Debug\net10.0-windows\Formative_SecBQuestion2.dll
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\bin\Debug\net10.0-windows\Formative_SecBQuestion2.pdb
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\Formative_SecBQuestion2.Form1.resources
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\Formative_SecBQuestion2.Properties.Resources.resources
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\Formative_SecBQuestion2.csproj.GenerateResource.cache
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\Formative_SecBQuestion2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\Formative_SecBQuestion2.AssemblyInfoInputs.cache
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\Formative_SecBQuestion2.AssemblyInfo.cs
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\Formative_SecBQuestion2.csproj.CoreCompileInputs.cache
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\Formative_SecBQuestion2.dll
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\refint\Formative_SecBQuestion2.dll
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\Formative_SecBQuestion2.pdb
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\Formative_SecBQuestion2.genruntimeconfig.cache
+C:\Users\enriq\source\repos\Formative_SecBQuestion2\obj\Debug\net10.0-windows\ref\Formative_SecBQuestion2.dll
