@@ -1,0 +1,16 @@
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\bin\Debug\net10.0\Formative_SecBQuestion1.exe
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\bin\Debug\net10.0\Formative_SecBQuestion1.deps.json
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\bin\Debug\net10.0\Formative_SecBQuestion1.runtimeconfig.json
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\bin\Debug\net10.0\Formative_SecBQuestion1.dll
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\bin\Debug\net10.0\Formative_SecBQuestion1.pdb
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\Formative_SecBQuestion1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\Formative_SecBQuestion1.AssemblyInfoInputs.cache
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\Formative_SecBQuestion1.AssemblyInfo.cs
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\Formative_SecBQuestion1.csproj.CoreCompileInputs.cache
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\Formative_SecBQuestion1.dll
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\refint\Formative_SecBQuestion1.dll
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\Formative_SecBQuestion1.pdb
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\Formative_SecBQuestion1.genruntimeconfig.cache
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\ref\Formative_SecBQuestion1.dll
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\Formative_SecBQuestion1.Form1.resources
+C:\Users\enriq\source\repos\Formative_SecBQuestion1\obj\Debug\net10.0\Formative_SecBQuestion1.csproj.GenerateResource.cache
