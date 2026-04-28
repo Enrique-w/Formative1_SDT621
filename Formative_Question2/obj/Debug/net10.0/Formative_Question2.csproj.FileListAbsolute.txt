@@ -1,0 +1,14 @@
+C:\Users\enriq\source\repos\Formative_Question2\bin\Debug\net10.0\Formative_Question2.exe
+C:\Users\enriq\source\repos\Formative_Question2\bin\Debug\net10.0\Formative_Question2.deps.json
+C:\Users\enriq\source\repos\Formative_Question2\bin\Debug\net10.0\Formative_Question2.runtimeconfig.json
+C:\Users\enriq\source\repos\Formative_Question2\bin\Debug\net10.0\Formative_Question2.dll
+C:\Users\enriq\source\repos\Formative_Question2\bin\Debug\net10.0\Formative_Question2.pdb
+C:\Users\enriq\source\repos\Formative_Question2\obj\Debug\net10.0\Formative_Question2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\enriq\source\repos\Formative_Question2\obj\Debug\net10.0\Formative_Question2.AssemblyInfoInputs.cache
+C:\Users\enriq\source\repos\Formative_Question2\obj\Debug\net10.0\Formative_Question2.AssemblyInfo.cs
+C:\Users\enriq\source\repos\Formative_Question2\obj\Debug\net10.0\Formative_Question2.csproj.CoreCompileInputs.cache
+C:\Users\enriq\source\repos\Formative_Question2\obj\Debug\net10.0\Formative_Question2.dll
+C:\Users\enriq\source\repos\Formative_Question2\obj\Debug\net10.0\refint\Formative_Question2.dll
+C:\Users\enriq\source\repos\Formative_Question2\obj\Debug\net10.0\Formative_Question2.pdb
+C:\Users\enriq\source\repos\Formative_Question2\obj\Debug\net10.0\Formative_Question2.genruntimeconfig.cache
+C:\Users\enriq\source\repos\Formative_Question2\obj\Debug\net10.0\ref\Formative_Question2.dll
